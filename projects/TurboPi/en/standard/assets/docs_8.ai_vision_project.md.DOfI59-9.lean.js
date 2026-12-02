@@ -374,6 +374,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
       createTextVNode("(1) Double click "),
       createBaseVNode("img", {
         loading: "lazy",
+        style: { "aspect-ratio": "87 / 84" },
         height: "84",
         width: "87",
         src: _imports_91,
